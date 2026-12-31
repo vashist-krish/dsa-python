@@ -1,4 +1,4 @@
-# das-java
+# dsa-java
 # GitHub launch kit — ready for 1 Jan 2027
 
 Checked 26 Dec 2026: GitHub is connected as **vashist-krish**, with **0 public repos**. So January Week 1 starts from a clean slate — these three READMEs are drafted so Day 1 is coding, not writing boilerplate.
